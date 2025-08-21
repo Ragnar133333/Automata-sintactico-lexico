@@ -1,0 +1,15 @@
+program programa(test):
+   var a,b,c,d:integer;
+  begin
+  sum = x + 25;
+  if (x > 3) then
+  begin
+  a = 2;
+  b = 3 + a;
+  end
+	while (a < b)  do
+  begin 
+    sum = sum + 1;
+    print *, 'lo que sea';
+  end.
+end.
